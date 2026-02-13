@@ -1,0 +1,7 @@
+[server]
+headless = true
+port = 10000
+enableXsrfProtection = true
+
+[client]
+showErrorDetails = false
